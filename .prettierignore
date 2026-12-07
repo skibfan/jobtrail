@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+dist
+coverage
+pnpm-lock.yaml
+
+# hand-written docs
+CLAUDE.md
+docs/
